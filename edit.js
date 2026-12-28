@@ -5,7 +5,7 @@
 
   const file = document.body.dataset.file, KEY = 'draft:' + file;
   const BLOCKS = 'section,.row,.stat,.quote,.tag,.video,.btn,.card,.about,.role,.post,.feature,.shot,form,li,p,h1,h2,h3,h4,img,nav a,.out';
-  const TEXT = 'h1,h2,h3,h4,p,li,.tag,.btn,.out,blockquote,figcaption,strong,small,b,.viral,.avatar,.logo span,nav a';
+  const TEXT = 'h1,h2,h3,h4,p,li,.tag,.btn,.out,blockquote,strong,small,b,figcaption span,.viral,.avatar,.logo span,nav a';
   const live = page.innerHTML;
   const store = { get() { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } },
                   set(v) { try { v ? localStorage.setItem(KEY, JSON.stringify(v)) : localStorage.removeItem(KEY); } catch {} } };

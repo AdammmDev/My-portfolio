@@ -42,9 +42,11 @@ if (location.hash === '#edit') {
   });
 
   // Client quotes: repeat them so the strip loops
-  if (!calm) $$('.track').forEach(t => {
+  $$('.track').forEach(t => {
     const items = [...t.children];
     items.forEach(q => { const c = q.cloneNode(true); c.setAttribute('aria-hidden', 'true'); t.append(c); });
+    const speed = 30; // pixels per second
+    t.style.setProperty('--time', t.scrollWidth / 2 / speed + 's');
     t.classList.add('run');
   });
 

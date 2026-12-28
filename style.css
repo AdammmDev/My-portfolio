@@ -41,7 +41,7 @@ footer nav{font-weight:400}
 .arrow::after{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M0 8h14M8 2l6 6-6 6'/%3E%3C/svg%3E")}
 
 /* Hero */
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:24px;min-height:calc(100vh - 104px)}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:24px;padding-bottom:40px}
 .badge{display:flex;align-items:center;gap:8px;padding:5px 12px;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:99px;background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent);font-size:11px;font-weight:700;letter-spacing:1px}
 .badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.3}}
@@ -63,10 +63,10 @@ footer nav{font-weight:400}
 .track{display:flex;width:max-content}
 .quote{position:relative;width:330px;margin-right:16px;padding:24px;background:rgba(255,255,255,.05);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .quote::before{content:"★★★★★";color:var(--accent);letter-spacing:2px;line-height:1}
-.quote img{position:absolute;top:24px;right:24px;width:22px}
+.quote img{width:22px}
 .quote blockquote{font:italic 14px/1.55 var(--sans);color:var(--soft);flex:1}
-.quote figcaption{font-size:11px;font-weight:700;color:var(--accent)}
-.track.run{animation:slide 45s linear infinite}
+.quote figcaption{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:700;color:var(--accent)}
+.track.run{animation:slide var(--time,150s) linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 @keyframes slide{to{transform:translateX(-50%)}}
 
@@ -162,5 +162,6 @@ input:focus,textarea:focus{outline:0;border-color:var(--accent)}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
+  /* the client reviews keep moving slowly on purpose; hovering pauses them */
+  *:not(.track),*::before,*::after{animation:none!important;transition:none!important}
 }
