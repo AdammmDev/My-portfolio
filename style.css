@@ -90,7 +90,7 @@ h2:not(.quiet),.connect h1{font-size:clamp(34px,5vw,72px);font-weight:800;line-h
 .shot>img{width:100%}
 .shot .btn{position:absolute;left:50%;top:64%;transform:translateX(-50%);white-space:nowrap}
 .post-bottom{margin-top:12px;padding-top:14px;border-top:1px solid var(--line);gap:20px}
-.up::before{content:"↑";margin-right:8px;color:#9ca3af}
+.views::before{content:"";display:inline-block;width:18px;height:13px;margin-right:8px;vertical-align:-1px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 13' fill='none' stroke='%239ca3af' stroke-width='1.800'%3E%3Cpath d='M1 6.500S4 1 9 1s8 5.500 8 5.500S14 12 9 12 1 6.500 1 6.500z'/%3E%3Ccircle cx='9' cy='6.500' r='2.200'/%3E%3C/svg%3E") center/contain no-repeat}
 .talk::before{content:"";display:inline-block;width:14px;height:11px;margin-right:9px;border:2px solid #9ca3af;border-radius:2px}
 .out{margin-left:auto;padding:9px 16px;border-radius:3px;background:var(--line);font:700 11px/1.5 var(--mono);letter-spacing:1px}
 .out::after{content:" ↗"}
